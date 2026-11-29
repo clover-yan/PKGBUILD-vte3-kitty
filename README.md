@@ -15,7 +15,7 @@ example — expect `\x1b[13;2u` for `Shift+Enter`.
 Upstream VTE does not implement this protocol yet, so this repository carries the
 unmerged merge request
 [!14](https://gitlab.gnome.org/GNOME/vte/-/merge_requests/14), rebased onto VTE
-0.84.1.
+0.84.2.
 
 ## Packages
 
@@ -56,11 +56,11 @@ Shells and applications that don't ask for it are unaffected.
   that `reset` can still be typed.
 - These packages have different names than the official ones, so `pacman -Syu`
   will **not** upgrade them. When VTE makes a new release, update `pkgver`, rebuild
-  and reinstall — otherwise you stay on 0.84.1, including missing security fixes.
+  and reinstall — otherwise you stay on 0.84.2, including missing security fixes.
 
 ## Credits
 
 The patch is from [VTE merge request !14](https://gitlab.gnome.org/GNOME/vte/-/merge_requests/14)
-by **unxed**, applied on top of VTE 0.84.1 with duplicate `#include` lines removed.
+by **unxed**, applied on top of VTE 0.84.2 with duplicate `#include` lines removed.
 VTE is licensed under LGPL-3.0-or-later. The packaging is based on the Arch Linux
 `vte3` PKGBUILD.
