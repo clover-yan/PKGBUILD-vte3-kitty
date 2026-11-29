@@ -38,6 +38,25 @@ back to the distribution packages:
 sudo pacman -S vte3 vte4
 ```
 
+## Updating
+
+Subscribe to the Arch packaging tag feed to be notified of new releases:
+
+```
+https://gitlab.archlinux.org/archlinux/packaging/packages/vte3/-/tags?format=atom
+```
+
+When a new tag appears, run:
+
+```sh
+scripts/update.sh
+```
+
+It compares the feed against `pkgver`/`pkgrel`, checks that the patch still
+applies to the new upstream tag, updates the packaging metadata and builds the
+packages. Use `--no-build` to only update the packaging files, or `--verify` to
+just test the patch against the current version.
+
 ## Behavior
 
 The change is opt-in. The terminal only switches to `CSI-u` encoding after an
