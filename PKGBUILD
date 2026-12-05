@@ -8,7 +8,7 @@ pkgname=(
   vte3-kitty
   vte4-kitty
 )
-pkgver=0.84.2
+pkgver=0.84.3
 pkgrel=1
 pkgdesc="Virtual Terminal Emulator widget (kitty keyboard protocol patch)"
 url="https://gitlab.gnome.org/GNOME/vte"
@@ -54,7 +54,7 @@ source=("git+https://gitlab.gnome.org/GNOME/vte.git#tag=$pkgver"
         # rebased onto $pkgver. Lets apps that request it (e.g. opencode) see
         # modified keys such as Shift+Enter and Ctrl+Enter.
         0001-kitty-keyboard-protocol.patch)
-b2sums=('6075d50037eef730aeb26fe8f03ef0e0b70658a37a99508210585320dddc5ee797615a258998a0eb19cb26f34541b8f0dfe47c197ca2cbb331937dde676eaf53'
+b2sums=('355a21bc3e87d6f15910dfa635df3112526c4abd52517add6cbb182ab7248df6aac7ace7531aeec02d37eae5a19497e3bd40958cfad8023ad66bd59b65eb3a96'
         'a01542f50debf1c7ec3bd3cbf9865c32a5de05523c3065ad4fce96c3101f7904df249ca68dc0663f5437673c32de3a753d03022f88192ebfcf3fdb324e762017')
 
 prepare() {
