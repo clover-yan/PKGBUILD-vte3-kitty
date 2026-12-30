@@ -9,7 +9,7 @@ pkgname=(
   vte4-kitty
 )
 pkgver=0.84.3
-pkgrel=1
+pkgrel=2
 pkgdesc="Virtual Terminal Emulator widget (kitty keyboard protocol patch)"
 url="https://gitlab.gnome.org/GNOME/vte"
 arch=(x86_64)
